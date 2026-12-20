@@ -1,0 +1,935 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Comparativa osciloscopios Fluke</title>
+<meta name="claude:search" content="Comparativa interactiva en pestañas de osciloscopios portátiles Fluke (125B, 190-204-III y MDA-550-III) para una línea de tubería de acero con soldador de alta frecuencia de 400 kW. Incluye un diagrama del soldador con puntos de medición, apartados desplegables sobre pinzas de corriente y el tanque, un simulador de pantalla, ficha técnica, una matriz ponderada y un selector de equipos con los tres osciloscopios, y los precios. Informe de recomendación de compra para gerencia en colores pastel.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Outfit:wght@600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fbfaff;--ink:#24223a;--mut:#5d5a78;--lav:#ece7ff;--lav2:#d3c8ff;--lavD:#5b4bc4;--mint:#d3f4e4;--mint2:#8fdcb6;--peach:#ffe3d6;--peach2:#ffb79a;--butter:#fff1bd;--rose:#ffdbe2;--rose2:#f3a3b4;--line:#e3def6}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3,h4,h5{font-family:Outfit,Inter,system-ui,sans-serif;font-weight:600;line-height:1.08;margin:0}
+h2{font-size:clamp(26px,3.4vw,38px);max-width:30ch}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}.nw{white-space:nowrap}.mut{color:var(--mut)}.small{font-size:14px}.intro{max-width:68ch;margin:.7em 0 0}
+pre,.scroll{overflow-x:auto}.scroll a{flex:none}html{scroll-padding-top:72px}
+a{color:var(--lavD)}button,input,select{font:inherit;color:inherit}:focus-visible{outline:3px solid var(--lavD);outline-offset:2px}
+.seg{display:inline-flex;flex-wrap:wrap;border:2px solid var(--lav2);border-radius:999px;background:#fff;padding:3px;gap:3px}
+.seg button{min-height:40px;padding:0 14px;border:0;border-radius:999px;background:transparent;cursor:pointer;font-weight:600}
+.seg button[aria-pressed=true]{background:var(--lav2)}
+.row{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:12px;align-items:center;margin:6px 0}
+.track{background:#fff;height:28px;display:flex;border-radius:999px;overflow:hidden}.fill{height:100%;background:var(--peach2)}.fill.b{background:var(--mint2)}.fill.ext{background:var(--mint2);opacity:.45}
+.v{font-size:14px;display:block;margin-top:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--line)}.stack td{display:flow-root;border:0!important;padding:3px 0!important;padding-inline-start:8em!important;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;font-weight:600;color:var(--mut)}.stack td:first-child{padding-inline-start:0!important;font-size:16px}.stack td:first-child::before{display:none}.row{grid-template-columns:minmax(0,1fr);gap:4px}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+
+<style>
+.strip{background:var(--lav)}
+.strip h1{font-size:clamp(32px,4.6vw,52px);max-width:24ch}
+.strip p{margin:.8em 0 0;max-width:72ch;color:var(--mut)}
+.nav{background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .scroll{display:flex;gap:2px;max-width:1240px;margin:0 auto;padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.nav a{display:block;padding:12px 10px;color:var(--ink);text-decoration:none;font-size:15px;white-space:nowrap}
+.nav a:hover{color:var(--lavD)}
+.nav a[aria-current=page]{color:var(--lavD);font-weight:600;box-shadow:inset 0 -3px 0 var(--lavD)}
+.nav{position:sticky;top:0;z-index:5}
+</style>
+<header class="strip band">
+  <div class="wrap">
+    <h1>Osciloscopio para la línea de tubería: Fluke 125B frente a <span class="nw">190-204-III</span></h1>
+    <p>Soldador de estado sólido Sanzheng <span class="nw">GGP-400/0.3-CC</span>: 400&nbsp;kW, bus DC de 450&nbsp;V y 890&nbsp;A, cuatro inversores MOSFET de 100&nbsp;kW, frecuencia de diseño de 250 a 300&nbsp;kHz. Alimentación de 380&nbsp;V trifásica desde un transformador.</p>
+  </div>
+</header>
+<nav class="nav" id="tabs" aria-label="Pestañas">
+  <div class="scroll">
+    <a href="#soldador" data-tab="soldador">Soldador</a><a href="#simulador" data-tab="simulador">Simulador</a><a href="#comparativo" data-tab="comparativo">Comparativo</a><a href="#planta" data-tab="planta">Planta</a><a href="#costo" data-tab="costo">Costo</a><a href="#limites" data-tab="limites">Límites y fuentes</a>
+  </div>
+</nav>
+
+<style>
+.hero .wrap{display:grid;gap:clamp(22px,3vw,40px);grid-template-columns:minmax(0,1fr)}
+@media(min-width:980px){.hero .wrap{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:start}}
+.verdict .lbl{display:inline-block;font-size:15px;font-weight:600;background:var(--mint);padding:4px 12px;border-radius:999px;margin:0 0 12px}
+.verdict h2{font-size:clamp(32px,4vw,46px)}
+.lead{font-size:18px;margin:.8em 0 1.2em}
+.verdict h3{font-size:20px;margin-top:1em}
+.ask{padding-left:1.3em;margin:.5em 0 1.2em}.ask li{margin:.35em 0}
+.note{background:var(--peach);padding:14px 16px;margin:0;border-radius:16px}
+.dg{background:var(--lav);padding:clamp(14px,2vw,22px);border-radius:24px}
+.dghead{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center;margin-bottom:16px}
+.dghead h3{font-size:20px}
+.stages{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.st{position:relative;background:#fff;padding:10px;border-radius:16px}
+.st svg{width:100%;height:30px;display:block}.st path{fill:none;stroke:var(--lavD);stroke-width:2}
+.st h4{font-size:15px;line-height:1.2;margin:8px 0 2px}.st p{margin:0 0 8px;font-size:13px;color:var(--mut)}
+.st.ar::after{content:"";position:absolute;right:-13px;top:22px;border-style:solid;border-width:6px 0 6px 9px;border-color:transparent transparent transparent var(--lavD)}
+.ctl{margin-top:16px;display:grid;grid-template-columns:minmax(0,1fr);gap:4px 16px}
+@media(min-width:620px){.ctl{grid-template-columns:minmax(0,2fr) minmax(0,3fr);align-items:center}}
+@media(max-width:619px){.stages{grid-template-columns:minmax(0,1fr)}.st.nd::after{display:none}.st.ar::after{right:auto;left:calc(50% - 6px);top:auto;bottom:-14px;border-width:9px 6px 0 6px;border-color:var(--lavD) transparent transparent transparent}}
+.pts{display:grid;gap:6px}
+.pt{display:block;text-align:left;width:100%;min-height:44px;padding:6px 10px;border:2px solid var(--line);border-radius:12px;background:#fff;cursor:pointer;font-size:14px;line-height:1.25}
+.pt b{margin-right:6px}.pt i{font-style:normal;font-size:13px;font-weight:600}
+.pt.on{outline:3px solid var(--ink);outline-offset:1px}
+.s-ok{background:var(--mint);border-color:var(--mint2)}.s-mid{background:var(--butter);border-color:#e6cc6a}.s-bad{background:var(--rose);border-color:var(--rose2)}.s-acc{background:#fff;border-style:dashed;border-color:#a8a2c8}.s-stop{background:var(--rose2);border-color:#e0899c}
+.detail{position:relative;background:#fff;margin-top:16px;padding:14px 16px;border-radius:16px;border:2px solid var(--lavD)}
+.stages>.detail{grid-column:1/-1;margin-top:0}
+.detail::before{content:"";position:absolute;top:-11px;left:calc(var(--ax,40px) - 10px);border-style:solid;border-width:0 10px 10px 10px;border-color:transparent transparent var(--lavD) transparent}
+.x{float:right;min-height:40px;padding:0 14px;margin:-4px -4px 6px 10px;border:2px solid var(--lav2);border-radius:999px;background:#fff;cursor:pointer;font-weight:600}
+.detail h4{font-size:20px;margin:0 0 6px}.detail p{margin:.4em 0}
+.vs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:14px;margin-top:12px}
+.vs h5{font-size:16px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.bd{font:600 13px/1.4 Inter,sans-serif;padding:2px 10px;border:2px solid;border-radius:999px}
+.go,.go2{min-height:44px;padding:0 16px;border:0;border-radius:999px;background:var(--lavD);color:#fff;font-weight:600;cursor:pointer}
+.go2{background:#fff;color:var(--lavD);border:2px solid var(--lavD)}
+.acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.hint{display:flex;gap:10px;align-items:center;background:#fff;border-radius:14px;padding:10px 14px;margin:0 0 14px;font-weight:600}
+.hint svg{flex:none;color:var(--lavD)}
+.pt .rw{display:flex;justify-content:space-between;align-items:baseline;gap:4px 8px;flex-wrap:wrap;margin-top:2px}
+.pt .vd{font-size:12px;font-weight:600;color:var(--lavD)}
+.pt.pulse{animation:pl 1.6s ease-in-out 4}
+@keyframes pl{50%{box-shadow:0 0 0 7px rgba(91,75,196,.28)}}
+</style>
+<section id="soldador" class="band hero" data-tab="soldador">
+  <div class="wrap">
+    <div class="verdict">
+      <p class="lbl">Recomendación</p>
+      <h2>Comprar el Fluke <span class="nw">190-204-III-S</span></h2>
+      <p class="lead">Es el único de los dos que puede diagnosticar la etapa de potencia del soldador: ve las compuertas de los MOSFET y los cuatro inversores de 100&nbsp;kW al mismo tiempo, con cada entrada aislada de las demás. Con el distribuidor en Panamá, el 190-204 cuesta USD&nbsp;8,082.97 más ITBMS, es decir USD&nbsp;8,648.78 en total. El 125B cuesta USD&nbsp;4,565.64 más ITBMS: la diferencia entre los dos es de USD&nbsp;3,517.33 antes de ITBMS.</p>
+      <h3>Qué se pide aprobar</h3>
+      <ol class="ask">
+        <li>Fluke 190-204-III-S, el kit con el software FlukeView: USD&nbsp;8,082.97 más ITBMS.</li>
+        <li>Una pinza flexible Fluke i3000s Flex-24 para el 190, que no trae pinza.</li>
+        <li>Una sonda Rogowski de banda ancha para medir corriente a 250–300&nbsp;kHz. Ninguno de los dos kits la trae; hay que cotizarla.</li>
+      </ol>
+      <p class="note"><b>Cuándo bastaría el 125B:</b> si el equipo se usará solo para mantenimiento general, como armónicos, buses de campo o revisar una o dos señales a la vez. No sirve para diagnosticar el inversor del soldador.</p>
+    </div>
+    <div class="dg" id="dg">
+      <div class="dghead">
+        <h3>Qué puede medir cada uno en el soldador</h3>
+        <div class="seg" role="group" aria-label="Equipo a mostrar">
+          <button type="button" id="sA" aria-pressed="false">Fluke 125B</button><button type="button" id="sB" aria-pressed="true">Fluke 190-204</button>
+        </div>
+      </div>
+      <p class="hint"><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11V5.5a1.5 1.5 0 0 1 3 0V11m0-1.5a1.5 1.5 0 0 1 3 0V11m0-.5a1.5 1.5 0 0 1 3 0V15a6 6 0 0 1-6 6h-1a5 5 0 0 1-4-2l-3-4a1.5 1.5 0 0 1 2.3-1.9L9 15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>Toque cada punto, de P1 a P7, para ver qué mide cada equipo. Tóquelo otra vez para cerrarlo.</p>
+      <div class="stages" id="stages"></div>
+      <div class="st ctl" id="ctl"></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.medb{background:var(--lav)}
+details.dd{background:#fff;border:2px solid var(--line);border-radius:18px;margin-top:12px}
+details.dd[open]{border-color:var(--lavD)}
+details.dd>summary{list-style:none;cursor:pointer;padding:14px 18px;display:flex;gap:14px;align-items:center;justify-content:space-between;font:600 18px/1.25 Outfit,Inter,sans-serif;min-height:44px}
+details.dd>summary::-webkit-details-marker{display:none}
+details.dd>summary::after{content:"+";flex:none;display:grid;place-items:center;width:32px;height:32px;border-radius:999px;background:var(--lav);color:var(--lavD);font:600 22px/1 Inter,sans-serif}
+details.dd[open]>summary::after{content:"–"}
+details.dd .sm{display:block;font:400 15px/1.45 Inter,sans-serif;color:var(--mut);margin-top:3px}
+.ddb{padding:0 18px 16px}.ddb p{margin:.5em 0}.ddb h4{font-size:17px;margin:14px 0 6px}.ddb ul{margin:.4em 0;padding-left:1.2em}.ddb li{margin:.3em 0}
+details.dd.in{background:var(--bg);margin-top:12px}
+details.dd.in>summary{font-size:16px;padding:10px 14px}
+.ctb{width:100%;border-collapse:collapse;margin:10px 0;font-size:15px}
+.ctb th,.ctb td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.ctb thead th{font-family:Outfit,Inter,sans-serif;background:var(--lav)}
+.ctb .w{background:var(--mint)}
+.lk{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:8px;font-size:15px}
+</style>
+<section id="medir" class="band medb" data-tab="soldador">
+  <div class="wrap">
+    <h2>Cómo medir el soldador con el 190-204</h2>
+    <p class="intro">El soldador se alimenta a 380&nbsp;V trifásica desde un transformador. Toque cada tema para desplegarlo.</p>
+    <details class="dd" id="d-pinza">
+      <summary><span>Pinza de corriente elegida: Fluke i3000s Flex-24<span class="sm">La entrada del soldador consume de 610 a 800&nbsp;A por fase; la pinza i400s llega solo a 400&nbsp;A.</span></span></summary>
+      <div class="ddb">
+        <p><b>Cálculo de la corriente de entrada.</b> I = P ÷ (√3 × V × FP). Con 400&nbsp;kW a 380&nbsp;V y factor de potencia 1 da 608&nbsp;A por fase. Con la eficiencia mínima de 85&nbsp;%, la potencia de entrada sube a unos 470&nbsp;kW: 715&nbsp;A con FP 1 y 794&nbsp;A con FP 0.9.</p>
+        <h4>Por qué la i3000s Flex-24</h4>
+        <ul>
+          <li><b>Rango de 3000&nbsp;A:</b> cubre los 610 a 800&nbsp;A con margen. La i400s llega solo a 400&nbsp;A.</li>
+          <li><b>Bobina flexible de 610&nbsp;mm:</b> rodea conductores de hasta 178&nbsp;mm, es decir los dos cables de 185&nbsp;mm² de cada fase juntos. La mordaza de la i400s abre 32&nbsp;mm.</li>
+          <li><b>De 10&nbsp;Hz a 50&nbsp;kHz:</b> alcanza con margen el armónico 51 de 60&nbsp;Hz (3,060&nbsp;Hz), así que sirve para ver los armónicos de corriente con la FFT del 190-204.</li>
+          <li><b>Salida BNC:</b> entra directo a un canal del 190-204, con 1&nbsp;mV/A en el rango de 3000&nbsp;A.</li>
+          <li><b>CAT III 600&nbsp;V:</b> suficiente para una red de 380&nbsp;V entre fases.</li>
+        </ul>
+        <div class="scroll">
+          <table class="ctb">
+            <thead><tr><th></th><th>Fluke i400s</th><th>Fluke i3000s Flex-24</th></tr></thead>
+            <tbody>
+              <tr><td>Rango</td><td>40 y 400&nbsp;A CA</td><td class="w">30, 300 y 3000&nbsp;A CA</td></tr>
+              <tr><td>Salida</td><td>10 y 1&nbsp;mV/A</td><td>100, 10 y 1&nbsp;mV/A</td></tr>
+              <tr><td>Ancho de banda</td><td>5&nbsp;Hz a 10&nbsp;kHz</td><td class="w">10&nbsp;Hz a 50&nbsp;kHz</td></tr>
+              <tr><td>Conductor máximo</td><td>32&nbsp;mm</td><td class="w">178&nbsp;mm</td></tr>
+              <tr><td>Seguridad</td><td>CAT IV 600&nbsp;V / CAT III 1000&nbsp;V</td><td>CAT III 600&nbsp;V</td></tr>
+              <tr><td>Alimentación</td><td>No necesita</td><td>2 pilas AA, unas 400&nbsp;h</td></tr>
+              <tr><td>En la entrada del soldador</td><td>No alcanza a plena carga</td><td class="w">Elegida</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><b>Cuidados:</b> centrar el cable dentro de la bobina, porque según la posición el error va de 1 a 3&nbsp;% del rango. No sirve para la salida de 250–300&nbsp;kHz, que necesita la sonda Rogowski de banda ancha.</p>
+        <p class="lk"><a href="https://media.fluke.com/3001fbdf-19d0-4332-aa75-b106007b3ae8_original%20file.pdf">Ficha técnica de la i3000s Flex-24 (PDF)</a><a href="https://www.fluke.com/en-us/product/accessories/current-clamps/fluke-i400s/ds">Ficha técnica de la i400s</a></p>
+      </div>
+    </details>
+    <details class="dd" id="d-inv">
+      <summary><span>¿Hay que medir los 4 inversores al mismo tiempo?<span class="sm">No para una revisión de rutina, pero sí para encontrar fallas intermitentes.</span></span></summary>
+      <div class="ddb">
+        <p>No es indispensable para una revisión de rutina. Con el 125B se puede medir por partes: el canal A se deja fijo en el inversor 1 como referencia y el canal B pasa al inversor 2, luego al 3 y después al 4. Así se ve el desfase de cada módulo contra el 1.</p>
+        <p>Como el 125B tiene una sola referencia común, las dos puntas negras deben ir al mismo punto, por ejemplo el negativo del bus DC. Eso solo vale si los cuatro módulos comparten el mismo bus DC; hay que confirmarlo en el diagrama de Sanzheng.</p>
+        <h4>Lo que se pierde midiendo por partes</h4>
+        <ul>
+          <li><b>Fallas intermitentes:</b> si el módulo 3 pierde pulsos de vez en cuando, no se ve mientras se mide el 2.</li>
+          <li><b>Misma carga:</b> las mediciones quedan en momentos y cargas distintas.</li>
+          <li><b>Tiempo:</b> el diagnóstico con la línea parada es más largo.</li>
+        </ul>
+        <p>El 190-204 resuelve los tres en una sola captura.</p>
+      </div>
+    </details>
+    <details class="dd" id="d-tanque">
+      <summary><span>Tanque y bobina (P6): qué son<span class="sm">El circuito resonante del soldador y la bobina que calienta los bordes del tubo.</span></span></summary>
+      <div class="ddb">
+        <p>El inversor alimenta un circuito resonante, el <b>tanque</b>: un banco de condensadores y un transformador o inductancia de salida, sintonizados a 250–300&nbsp;kHz. De ahí sale la <b>bobina de inducción</b>, que rodea el tubo abierto. La corriente de alta frecuencia que induce en el fleje se concentra en los bordes y los calienta hasta la temperatura de forja; los rodillos de presión los unen y así queda la soldadura. El impeder, dentro del tubo, concentra el campo magnético.</p>
+        <p>Se marca como zona de no medición porque combina tensión que puede ser alta según la topología, corrientes de miles de amperios y un campo magnético que induce errores en los cables de medición.</p>
+        <details class="dd in">
+          <summary>¿Hace falta un osciloscopio de más capacidad?</summary>
+          <div class="ddb">
+            <p><b>No hace falta un osciloscopio de más capacidad:</b> 200&nbsp;MHz es unas 700 veces 300&nbsp;kHz. Si algún día hay que medir ahí, lo que falta son las sondas:</p>
+            <ul>
+              <li>Una sonda de alta tensión adecuada. Por ejemplo, la VPS421 de Fluke, que viene con el MDA-550-III, tiene una tensión de trabajo de 2000&nbsp;V. Antes hay que confirmar con Sanzheng la tensión máxima real del tanque.</li>
+              <li>La sonda Rogowski de banda ancha.</li>
+            </ul>
+            <p>En la práctica, el tanque se revisa de otras formas: con las lecturas del propio soldador (tensión, corriente, frecuencia y potencia), con termografía, y con el equipo desenergizado (capacitancia de los condensadores, aprietes y flujo de agua).</p>
+          </div>
+        </details>
+      </div>
+    </details>
+  </div>
+</section>
+
+<style>
+.simb{background:var(--mint)}
+.inst{display:grid;grid-template-columns:minmax(0,1fr);gap:18px;margin-top:22px;background:#fff;border-radius:28px;padding:clamp(12px,2vw,22px);box-shadow:0 10px 0 var(--mint2)}
+@media(min-width:980px){.inst{grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:start}}
+.bez{background:#1f1d33;border-radius:18px;padding:10px}
+#scr{width:100%;aspect-ratio:10/7;display:block;border-radius:10px;background:#262440}
+.simnote{color:#c9c5e6;font-size:13px;margin:8px 4px 0}
+.sctl{display:grid;gap:14px;align-content:start}
+.sctl .lb{font-weight:600;margin:0 0 6px}
+.sctl input[type=range]{width:100%;height:40px;margin:0;accent-color:var(--lavD)}
+.sctl input[type=range]:disabled,.ck:has(input:disabled){opacity:.45}
+.ck{display:flex;gap:10px;align-items:center;min-height:44px;cursor:pointer}
+.ck input{width:22px;height:22px;accent-color:var(--lavD);flex:none}
+.live{justify-self:start;min-height:44px;padding:0 18px;border:2px solid var(--lav2);border-radius:999px;background:#fff;font-weight:600;cursor:pointer}
+.live[aria-pressed=true]{background:var(--lav2)}
+.rd{background:var(--lav);border-radius:16px;padding:12px 14px;display:grid;gap:6px}
+.rd p{margin:0}.rd b{display:block;font-size:13px;color:var(--mut);font-weight:600}
+#rv{font-family:Outfit,Inter,sans-serif;font-size:20px;line-height:1.2}
+</style>
+<section id="simulador" class="band simb" data-tab="simulador">
+  <div class="wrap">
+    <h2>En la pantalla se ve la diferencia: el 125B pierde la compuerta alta y dos de los cuatro inversores</h2>
+    <p class="intro">Elija el equipo, el punto de medición y la escala de tiempo. Las formas de onda son idealizadas y los valores de tiempo muerto y desfase son ejemplos, no mediciones del soldador.</p>
+    <div class="inst">
+      <div class="bez">
+        <canvas id="scr" role="img" aria-label="Pantalla simulada del osciloscopio"></canvas>
+        <p class="simnote" id="sn"></p>
+      </div>
+      <div class="sctl" id="simctl">
+        <div><p class="lb">Equipo</p><div class="seg" role="group" aria-label="Equipo"><button type="button" data-g="sc" data-v="a">Fluke 125B</button><button type="button" data-g="sc" data-v="b">Fluke 190-204</button></div></div>
+        <div><p class="lb">Punto de medición</p><div class="seg" role="group" aria-label="Punto"><button type="button" data-g="sig" data-v="p2">P2 Bus DC</button><button type="button" data-g="sig" data-v="p3">P3 Compuertas</button><button type="button" data-g="sig" data-v="p4">P4 Inversores</button></div></div>
+        <div><p class="lb">Escala de tiempo</p><div class="seg" role="group" aria-label="Escala"><button type="button" data-g="tb" data-v="cyc">1 µs/div: ciclos</button><button type="button" data-g="tb" data-v="edge">200 ns/div: flanco</button></div></div>
+        <div><label class="lb" for="ff">Frecuencia del inversor: <output id="ffo"></output> kHz</label><input type="range" id="ff" min="250" max="300" step="5" value="280"></div>
+        <div><label class="lb" for="fd">Tiempo muerto de ejemplo: <output id="fdo"></output> ns</label><input type="range" id="fd" min="100" max="800" step="50" value="300"></div>
+        <label class="ck"><input type="checkbox" id="fx" checked> Inversor 3 desfasado (falla de ejemplo)</label>
+        <button type="button" class="live" id="lv" aria-pressed="true">Captura en vivo</button>
+        <div class="rd" aria-live="polite">
+          <p><b>Detalle de la captura</b><span id="r1"></span></p>
+          <p><b>Canales en pantalla</b><span id="r2"></span></p>
+          <p><b>Lectura</b><span id="r3"></span></p>
+          <p id="rv"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.diffs{display:grid;gap:26px;margin-top:24px;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr))}
+.diffs>div{background:var(--lav);border-radius:20px;padding:16px 18px}
+.diffs h3{font-size:19px;margin-bottom:8px}
+.diffs .n{font-size:14px;color:var(--mut);margin:.4em 0 0}
+.iso{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}
+.iso div{background:#fff;padding:12px;border-radius:14px}
+.iso svg{width:130px;height:48px;display:block;margin-bottom:6px}
+.iso circle{fill:#fff;stroke:var(--ink);stroke-width:1.5}.iso line{stroke:var(--ink);stroke-width:1.5}.iso .g{stroke:var(--lavD);stroke-width:3}
+.iso text{fill:var(--ink);font:600 9px Inter,sans-serif;text-anchor:middle}
+</style>
+<section id="diferencias" class="band" data-tab="comparativo">
+  <div class="wrap">
+    <h2>El 190-204 muestrea más de 30 veces más rápido y aísla cada entrada</h2>
+    <p class="intro">Estas cinco diferencias deciden si se puede diagnosticar el inversor de 250–300&nbsp;kHz. Barra durazno: 125B. Barra menta: 190-204. Toque «¿Qué significa?» en cada una para ver la explicación.</p>
+    <div class="diffs">
+      <div>
+        <h3>Ancho de banda</h3>
+        <div class="row"><span>Fluke 125B</span><div><div class="track"><div class="fill" style="width:20%"></div></div><span class="v">40&nbsp;MHz</span></div></div>
+        <div class="row"><span>Fluke 190-204</span><div><div class="track"><div class="fill b" style="width:100%"></div></div><span class="v">200&nbsp;MHz</span></div></div>
+        <p class="n">Con la sonda 10:1. Con los cables blindados del 125B baja a 12.5&nbsp;MHz.</p>
+        <details class="dd in"><summary>¿Qué significa?</summary><div class="ddb"><p>Es la frecuencia más alta que el osciloscopio reproduce sin deformarla. Como regla práctica, se pide de 5 a 10 veces la frecuencia más rápida que se quiere ver. La onda del inversor es de 250–300&nbsp;kHz, pero cada conmutación de los MOSFET dura decenas de nanosegundos y contiene componentes de decenas de MHz. Con 40&nbsp;MHz, el 125B muestra la forma general. Con 200&nbsp;MHz, el 190-204 muestra además los flancos y las oscilaciones que delatan un MOSFET o un driver en mal estado.</p></div></details>
+      </div>
+      <div>
+        <h3>Muestreo en tiempo real</h3>
+        <div class="row"><span>Fluke 125B</span><div><div class="track"><div class="fill" style="width:3.2%"></div></div><span class="v">40&nbsp;MS/s: un punto cada 25&nbsp;ns</span></div></div>
+        <div class="row"><span>Fluke 190-204</span><div><div class="track"><div class="fill b" style="width:100%"></div></div><span class="v">1.25&nbsp;GS/s con 4 canales (2.5&nbsp;GS/s con 2): un punto cada 0.8&nbsp;ns</span></div></div>
+        <p class="n">El 125B llega a 4&nbsp;GS/s solo en muestreo equivalente, que sirve para señales repetitivas y estables, no para eventos únicos.</p>
+        <details class="dd in"><summary>¿Qué significa?</summary><div class="ddb"><p>Es cuántos puntos toma el equipo por segundo en una sola pasada. El 125B toma un punto cada 25&nbsp;ns, así que un flanco de 30&nbsp;ns queda con uno o dos puntos. El 190-204 toma un punto cada 0.8&nbsp;ns con sus cuatro canales. El muestreo equivalente del 125B arma la imagen con muchos ciclos repetidos: sirve si la señal se repite idéntica, pero no captura un evento único, como un pulso perdido o un disparo falso, que es lo que suele causar las fallas.</p></div></details>
+      </div>
+      <div>
+        <h3>Canales</h3>
+        <div class="row"><span>Fluke 125B</span><div><div class="track"><div class="fill" style="width:50%"></div></div><span class="v">2</span></div></div>
+        <div class="row"><span>Fluke 190-204</span><div><div class="track"><div class="fill b" style="width:100%"></div></div><span class="v">4</span></div></div>
+        <details class="dd in"><summary>¿Qué significa?</summary><div class="ddb"><p>Es cuántas señales se ven al mismo tiempo. Diagnosticar un inversor es comparar: la compuerta alta contra la baja, un módulo contra otro, la tensión contra la corriente. Con dos canales hay que medir por partes y en momentos distintos; con cuatro, todo queda en una sola captura.</p></div></details>
+      </div>
+      <div>
+        <h3>Tensión máxima de medición</h3>
+        <div class="row"><span>Fluke 125B</span><div><div class="track"><div class="fill" style="width:75%"></div></div><span class="v">750&nbsp;V en CAT III, 600&nbsp;V en CAT IV</span></div></div>
+        <div class="row"><span>Fluke 190-204</span><div><div class="track"><div class="fill b" style="width:100%"></div></div><span class="v">1000&nbsp;V en CAT III, 600&nbsp;V en CAT IV</span></div></div>
+        <details class="dd in"><summary>¿Qué significa?</summary><div class="ddb"><p>La categoría indica dónde se puede medir con seguridad ante sobretensiones: CAT III son los tableros, alimentadores y máquinas de la planta, y CAT IV es la acometida. Con la red de 380&nbsp;V, el bus DC del soldador puede tener picos de 540 a 590&nbsp;V. El 125B (750&nbsp;V en CAT III) queda con poco margen; el 190-204 (1000&nbsp;V en CAT III) tiene margen de sobra.</p></div></details>
+      </div>
+      <div>
+        <h3>Aislamiento entre entradas</h3>
+        <div class="iso">
+          <div>
+            <svg viewBox="0 0 130 48" aria-hidden="true"><circle cx="30" cy="12" r="8"/><text x="30" y="15">A</text><circle cx="70" cy="12" r="8"/><text x="70" y="15">B</text><line x1="30" y1="20" x2="30" y2="36"/><line x1="70" y1="20" x2="70" y2="36"/><line class="g" x1="20" y1="36" x2="80" y2="36"/><text x="102" y="39">COM</text></svg>
+            <b>Fluke 125B</b><br><span class="small">Las dos entradas comparten la referencia COM. Todo lo conectado a COM debe estar al mismo potencial.</span>
+          </div>
+          <div>
+            <svg viewBox="0 0 130 48" aria-hidden="true"><circle cx="17" cy="12" r="8"/><text x="17" y="15">1</text><circle cx="49" cy="12" r="8"/><text x="49" y="15">2</text><circle cx="81" cy="12" r="8"/><text x="81" y="15">3</text><circle cx="113" cy="12" r="8"/><text x="113" y="15">4</text><line x1="17" y1="20" x2="17" y2="36"/><line x1="49" y1="20" x2="49" y2="36"/><line x1="81" y1="20" x2="81" y2="36"/><line x1="113" y1="20" x2="113" y2="36"/><line class="g" x1="8" y1="36" x2="26" y2="36"/><line class="g" x1="40" y1="36" x2="58" y2="36"/><line class="g" x1="72" y1="36" x2="90" y2="36"/><line class="g" x1="104" y1="36" x2="122" y2="36"/></svg>
+            <b>Fluke 190-204</b><br><span class="small">Cada entrada está aislada de las demás y de tierra, con su propia referencia.</span>
+          </div>
+        </div>
+        <details class="dd in"><summary>¿Qué significa?</summary><div class="ddb"><p>En el 125B, las dos entradas comparten la referencia COM, así que ambas puntas negras deben ir al mismo potencial. Si se conectan a puntos distintos, hay riesgo de cortocircuito a través del equipo o de una lectura falsa. En el 190-204, cada entrada tiene su propia referencia aislada. Eso permite medir a la vez puntos que están a potenciales distintos, como la compuerta del MOSFET alto, cuya referencia se mueve entre 0 y 450&nbsp;V trescientas mil veces por segundo, y la del MOSFET bajo.</p></div></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.fichab{background:var(--peach)}
+.tw{margin-top:20px;background:#fff;border-radius:20px;padding:6px 14px}
+.tbl{width:100%;border-collapse:collapse}
+.tbl th,.tbl td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl tr:last-child td{border-bottom:0}
+.tbl thead th{font-family:Outfit,Inter,sans-serif;font-size:17px}
+.tbl td:first-child{font-weight:600;width:24%}
+.tbl .w{background:var(--mint);border-radius:10px}
+.tbl .w.a{background:var(--peach)}
+</style>
+<section id="ficha" class="band fichab" data-tab="comparativo">
+  <div class="wrap">
+    <h2>Ficha técnica: el 125B gana en armónicos y buses de campo</h2>
+    <p class="intro">Resaltada, la columna que tiene ventaja en cada fila. Datos verificados con las fichas oficiales de Fluke de ambos equipos y con el manual del 125B.</p>
+    <div class="tw">
+      <table class="tbl stack">
+        <thead><tr><th>Característica</th><th>Fluke 125B/INT/S</th><th>Fluke 190-204-III-S</th></tr></thead>
+        <tbody>
+          <tr><td>Tiempo de subida</td><td>Menos de 8.75&nbsp;ns</td><td class="w">1.7&nbsp;ns</td></tr>
+          <tr><td>Captura de transitorios cortos</td><td>Desde 25&nbsp;ns</td><td class="w">Desde 8&nbsp;ns</td></tr>
+          <tr><td>Memoria de forma de onda</td><td>Grabador con 400 millones de muestras internas y 1,500 millones en microSD</td><td>10,000 muestras por canal; modo ScopeRecord de 30,000 puntos por canal</td></tr>
+          <tr><td>Registro de largo plazo</td><td>Lecturas: hasta 2 semanas y 1024 eventos. Formas de onda: hasta 14 días en microSD</td><td>TrendPlot hasta 22 días con una lectura (5.5 días con cuatro); ScopeRecord hasta 40&nbsp;h; repite las últimas 100 pantallas</td></tr>
+          <tr><td>Potencia</td><td>W, VA, var y FP, monofásica o trifásica balanceada</td><td>W, VA, VA reactiva y FP</td></tr>
+          <tr><td>Armónicos</td><td class="w a">Tabla hasta el orden 51</td><td>No tiene tabla; solo espectro FFT</td></tr>
+          <tr><td>Variadores de frecuencia</td><td>VPWM no figura en la ficha</td><td class="w">VPWM y relación V/Hz</td></tr>
+          <tr><td>Buses de campo</td><td class="w a">Prueba BusHealth: AS-i, CAN, Interbus S, Modbus, Foundation Fieldbus H1, Profibus DP y PA</td><td>Sin prueba automática</td></tr>
+          <tr><td>Multímetro</td><td class="w a">Resistencia, continuidad, diodo y capacitancia</td><td>No; el multímetro solo viene en los modelos de 2 canales. No es un requisito para la planta.</td></tr>
+          <tr><td>Sondas incluidas</td><td>Una sonda 10:1 VP41 y cables blindados</td><td class="w">Cuatro sondas 10:1 VPS410-II, 1000&nbsp;V CAT III</td></tr>
+          <tr><td>Pinza de corriente incluida</td><td class="w a">i400s: hasta 400&nbsp;A CA, de 5&nbsp;Hz a 10&nbsp;kHz</td><td>No incluye</td></tr>
+          <tr><td>Contenido del kit /S</td><td>Software FlukeView, estuche blando, colgador magnético y protector de pantalla</td><td>Kit SCC293: software FlukeView completo, estuche y adaptador Wi-Fi</td></tr>
+          <tr><td>Batería y peso</td><td>7&nbsp;h · 1.4&nbsp;kg</td><td>Hasta 7&nbsp;h · 2.2&nbsp;kg</td></tr>
+          <tr><td>Protección ambiental</td><td>IP51, contra polvo y goteo</td><td>IP51, contra polvo y goteo</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <details class="dd" id="d-arm">
+      <summary><span>Armónicos del 125B: qué mide y dónde sirve en la planta<span class="sm">Del armónico 1 al 51, con THD y factor K.</span></span></summary>
+      <div class="ddb">
+        <p>Mide desde la componente DC hasta el armónico 51, con THD y factor K, y cada armónico se lee por separado en Vrms, Arms o W. Trabaja en monofásico y en trifásico de 3 conductores con cargas balanceadas; en trifásico solo da la componente fundamental y solo en modo AUTOSET. También mide W, VA, var, FP, DPF y frecuencia.</p>
+        <h4>Dónde sirve en una planta metalúrgica</h4>
+        <ul>
+          <li>Entrada del soldador de alta frecuencia: el rectificador genera los armónicos típicos 5, 7, 11 y 13.</li>
+          <li>Variadores de perfiladoras, cortadoras y grúas.</li>
+          <li>Filtros de armónicos y bancos de condensadores: comprobar que el filtro baja el THD y detectar resonancias.</li>
+          <li>Transformadores: el factor K indica cuánto se calientan por armónicos.</li>
+          <li>Tableros con cargas electrónicas: tercer armónico en el neutro.</li>
+        </ul>
+      </div>
+    </details>
+    <details class="dd" id="d-fft">
+      <summary><span>Tabla de armónicos hasta el orden 51 frente al espectro FFT<span class="sm">La tabla verifica; la FFT busca el origen del ruido.</span></span></summary>
+      <div class="ddb">
+        <div class="scroll">
+          <table class="ctb">
+            <thead><tr><th></th><th>Tabla de armónicos (125B)</th><th>Espectro FFT (190-204)</th></tr></thead>
+            <tbody>
+              <tr><td>Qué muestra</td><td>El valor exacto de cada múltiplo entero de la red, del 1 al 51 (a 60&nbsp;Hz, hasta 3,060&nbsp;Hz), más el THD.</td><td>Todas las frecuencias presentes en la forma de onda, también las que no son múltiplos de la red.</td></tr>
+              <tr><td>Cómo se lee</td><td>Números listos para comparar con límites como los de IEEE 519.</td><td>Un gráfico; cada valor se lee con cursores, sin THD automático.</td></tr>
+              <tr><td>Para qué sirve</td><td>Verificar cumplimiento y el efecto de un filtro de armónicos.</td><td>Encontrar de dónde viene un ruido: la conmutación de un variador o los 250–300&nbsp;kHz del soldador.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Se complementan: la tabla dice cuánto hay de cada armónico; la FFT muestra todo lo que hay en la señal, aunque no sea armónico de la red.</p>
+      </div>
+    </details>
+    <details class="dd" id="d-bus">
+      <summary><span>Buses de campo: prueba BusHealth del 125B<span class="sm">AS-i, CAN, Interbus S, Modbus, Foundation Fieldbus H1 y Profibus DP y PA.</span></span></summary>
+      <div class="ddb">
+        <p>Prueba AS-i, CAN, Interbus S, Modbus RS-232 y RS-485, Foundation Fieldbus H1, Profibus DP y Profibus PA. Revisa la señal eléctrica, no el contenido de los datos:</p>
+        <ul>
+          <li>Niveles alto y bajo, tensión de polarización, tiempos de subida y bajada, jitter y sobreimpulsos.</li>
+          <li>Marca cada parámetro como bueno, débil o malo según la norma del bus.</li>
+          <li>Tiene un modo de diagrama de ojo para ver la calidad de la señal.</li>
+        </ul>
+        <p>Detecta terminadores dañados o faltantes, empalmes defectuosos, cortocircuitos y reflexiones. En una planta metalúrgica aplica, por ejemplo, a la comunicación entre PLC y variadores por Modbus RTU o Profibus DP, a la periferia remota por Profibus, a sensores en AS-i y a equipos con CAN. No cubre redes Ethernet industriales como PROFINET o EtherNet/IP.</p>
+      </div>
+    </details>
+  </div>
+</section>
+
+<style>
+.matb{background:var(--lav)}
+.presets{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 6px}
+.presets button{min-height:44px;padding:0 16px;border:2px solid var(--lav2);border-radius:999px;background:#fff;cursor:pointer;font-weight:600}
+.presets button[aria-pressed=true]{background:var(--lav2)}
+.mx{display:grid;gap:28px;grid-template-columns:minmax(0,1fr);margin-top:10px}
+@media(min-width:980px){.mx{grid-template-columns:minmax(0,7fr) minmax(0,5fr);align-items:start}}
+#crit{background:#fff;border-radius:20px;padding:4px 18px}
+.cr{display:grid;grid-template-columns:minmax(0,1fr);gap:4px;padding:12px 0;border-bottom:1px solid var(--line)}
+.cr:last-child{border-bottom:0}
+@media(min-width:700px){.cr{grid-template-columns:minmax(0,5fr) minmax(0,4fr) minmax(0,2fr);gap:16px;align-items:center}}
+.cr .t{display:block;font-weight:600}.cr label{display:block;font-size:14px}
+.cr input[type=range]{width:100%;height:44px;margin:0;accent-color:var(--lavD)}
+.res{background:#fff;padding:20px;border-radius:20px}
+@media(min-width:980px){.res{position:sticky;top:64px}}
+.res h3{font-size:20px}
+.sc{display:grid;grid-template-columns:7em minmax(0,1fr) auto;gap:10px;align-items:center;margin:14px 0}
+.sc output{font:600 32px/1 Outfit,Inter,sans-serif;text-align:right}
+.sc .track{background:var(--lav)}
+#gap{font-size:17px;margin:.6em 0 0}
+.fill.m{background:#b9a9ff}
+</style>
+<section id="matriz" class="band matb" data-tab="planta">
+  <div class="wrap">
+    <h2>Matriz ponderada: el MDA-550-III y el 190-204 quedan arriba; el presupuesto decide entre ellos</h2>
+    <p class="intro">Cada criterio tiene un puntaje de 1 a 5 por equipo, asignado a partir de las fichas oficiales. Los pesos son una propuesta: muévalos o elija un enfoque y el resultado se recalcula. El MDA-550-III está como tercera opción; su nota de costo usa el precio de EE.&nbsp;UU., porque aún no hay precio local.</p>
+    <div class="presets" role="group" aria-label="Enfoques de peso">
+      <button type="button" data-k="sold" aria-pressed="true">Prioridad soldador</button>
+      <button type="button" data-k="gen" aria-pressed="false">Mantenimiento general</button>
+      <button type="button" data-k="pres" aria-pressed="false">Presupuesto ajustado</button>
+    </div>
+    <div class="mx">
+      <div id="crit"></div>
+      <div class="res">
+        <h3>Puntaje sobre 100</h3>
+        <div class="sc"><span>Fluke 125B</span><div class="track"><div class="fill" id="bA"></div></div><output id="nA"></output></div>
+        <div class="sc"><span>Fluke 190-204</span><div class="track"><div class="fill b" id="bB"></div></div><output id="nB"></output></div>
+        <div class="sc"><span>MDA-550-III</span><div class="track"><div class="fill m" id="bM"></div></div><output id="nM"></output></div>
+        <p id="gap"></p>
+        <p class="small mut">Puntaje = suma de peso × nota, dividida entre la suma de pesos × 5.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.eqg{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));margin-top:20px}
+.eqc{display:grid;gap:8px;align-content:start;background:#fff;border:2px solid var(--line);border-radius:20px;padding:14px 16px;cursor:pointer}
+.eqc:has(input:checked){border-color:var(--lavD);background:#f6f3ff}
+.eqc .hd{display:flex;gap:10px;align-items:flex-start}
+.eqc input{width:22px;height:22px;margin:2px 0 0;accent-color:var(--lavD);flex:none}
+.eqc h3{font-size:18px}.eqc p{margin:0;font-size:15px}
+.cov{display:flex;flex-wrap:wrap;gap:6px}
+.cov span{font-size:13px;font-weight:600;padding:2px 10px;border-radius:999px}
+.c2{background:var(--mint)}.c1{background:var(--butter)}
+.eqr{margin-top:18px;background:var(--lav);border-radius:20px;padding:16px 18px;display:grid;gap:4px}
+.eqr .sc{margin:6px 0}.eqr .sc output{font-size:26px}.eqr .sc .track{background:#fff}
+#eqt{margin:6px 0 0;font-size:17px}
+</style>
+<section id="equipos" class="band" data-tab="planta">
+  <div class="wrap">
+    <h2>Fuera del soldador, el MDA-550-III cubre más; solo el 125B prueba buses de campo</h2>
+    <p class="intro">Marque lo que su equipo de mantenimiento mide con frecuencia y vea qué porcentaje cubre cada osciloscopio.</p>
+    <div class="eqr" aria-live="polite">
+      <div class="sc"><span>Fluke 125B</span><div class="track"><div class="fill" id="eA"></div></div><output id="eAn"></output></div>
+      <div class="sc"><span>Fluke 190-204</span><div class="track"><div class="fill b" id="eB"></div></div><output id="eBn"></output></div>
+      <div class="sc"><span>MDA-550-III</span><div class="track"><div class="fill m" id="eM"></div></div><output id="eMn"></output></div>
+      <p id="eqt"></p>
+    </div>
+    <div class="eqg" id="eqg"></div>
+  </div>
+</section>
+
+<style>
+.costb{background:var(--mint)}
+.calc{display:grid;gap:20px;grid-template-columns:minmax(0,1fr);margin-top:22px}
+@media(min-width:900px){.calc{grid-template-columns:minmax(0,5fr) minmax(0,7fr);align-items:start}}
+.cin,.cout{background:#fff;border-radius:20px;padding:18px}
+.cin h3,.cout h3{font-size:19px;margin-bottom:10px}
+.qtb{width:100%;border-collapse:collapse;font-size:16px}
+.qtb td{padding:9px 4px;border-bottom:1px solid var(--line)}
+.qtb td:last-child{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.qtb .st td{font-weight:600}
+.qtb .tt td{font:600 20px/1.2 Outfit,Inter,sans-serif;border-bottom:0;padding-top:12px}
+.cout .row{grid-template-columns:minmax(0,9em) minmax(0,1fr)}
+.cout .track{background:var(--lav)}
+.big{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;margin-top:16px}
+.big div{background:var(--lav);border-radius:16px;padding:14px}
+.big b{display:block;font:600 clamp(20px,1.9vw,26px)/1.1 Outfit,Inter,sans-serif;margin-top:4px;white-space:nowrap}
+.big .k{background:var(--peach)}
+.mdac{margin-top:20px}
+.big .small{display:block}
+</style>
+<section id="costo" class="band costb" data-tab="costo">
+  <div class="wrap">
+    <h2>Precios en Panamá: USD&nbsp;8,082.97 el 190-204 y USD&nbsp;4,565.64 el 125B, antes de ITBMS</h2>
+    <p class="intro">Precios del distribuidor en Panamá, de diciembre de 2026. Antes de comprar hay que confirmarlos con una cotización vigente. El MDA-550-III no tiene precio local: aparece con precios de EE.&nbsp;UU. como referencia.</p>
+    <div class="calc">
+      <div>
+      <div class="cin">
+        <h3>Precio por equipo, antes de ITBMS</h3>
+        <table class="qtb">
+          <tbody>
+            <tr><td>Fluke 125B/INT/S</td><td>USD&nbsp;4,565.64</td></tr>
+            <tr><td>Fluke 190-204-III-S</td><td>USD&nbsp;8,082.97</td></tr>
+          </tbody>
+        </table>
+      </div>
+        <div class="cin mdac">
+          <h3>Fluke MDA-550-III: precios de referencia en EE.&nbsp;UU.</h3>
+          <table class="qtb">
+            <tbody>
+              <tr><td><a href="https://www.testequity.com/product/39641-1-FLUKE-MDA-550-III">TestEquity</a></td><td>USD&nbsp;9,388.99</td></tr>
+              <tr><td><a href="https://transcat.com/fluke-mda-550-iii-motor-drive-analyzer-4-channel-color-pro">Transcat</a></td><td>USD&nbsp;9,388.99</td></tr>
+              <tr><td><a href="https://www.fluke.com/en-us/product/electrical-testing/portable-oscilloscopes/mda-550">Tienda Fluke</a></td><td>USD&nbsp;10,766.69</td></tr>
+              <tr class="st"><td>Con ITBMS 7&nbsp;% (cálculo referencial)</td><td>USD&nbsp;10,046.22 a 11,520.36</td></tr>
+            </tbody>
+          </table>
+          <p class="small mut">Precios consultados en diciembre de 2026, sin flete ni aranceles. Incluye tres pinzas i400s, que el 190-204 no trae; ninguno de los dos trae la i3000s Flex-24 que necesita la entrada del soldador. Para compararlo en igualdad con el 190-204 hay que pedir su precio en Panamá.</p>
+        </div>
+      </div>
+      <div class="cout">
+        <h3>Cada equipo con su ITBMS (7&nbsp;%, cálculo)</h3>
+        <div class="row"><span>Fluke 125B/INT/S</span><div><div class="track"><div class="fill" style="width:42.4%"></div></div><span class="v">USD&nbsp;4,565.64 + ITBMS USD&nbsp;319.59</span></div></div>
+        <div class="row"><span><span class="nw">Fluke 190-204-III-S</span></span><div><div class="track"><div class="fill b" style="width:75.1%"></div></div><span class="v">USD&nbsp;8,082.97 + ITBMS USD&nbsp;565.81</span></div></div>
+        <div class="row"><span><span class="nw">Fluke MDA-550-III</span><span class="v mut">Precio de EE.&nbsp;UU., referencial</span></span><div><div class="track"><div class="fill m" style="width:87.2%"></div><div class="fill m" style="width:12.8%;opacity:.45"></div></div><span class="v">USD&nbsp;9,388.99 a 10,766.69 + ITBMS USD&nbsp;657.23 a 753.67</span></div></div>
+        <div class="big">
+          <div><span>Fluke 125B</span><b>USD&nbsp;4,885.23</b></div>
+          <div><span>Fluke 190-204</span><b>USD&nbsp;8,648.78</b></div>
+          <div><span>Fluke MDA-550-III, referencial</span><b>USD&nbsp;10,046.22</b><span class="small mut">a USD&nbsp;11,520.36</span></div>
+          <div class="k"><span>Diferencia 190-204 frente al 125B</span><b>USD&nbsp;3,763.55</b></div>
+        </div>
+        <p class="small mut">El ITBMS está calculado por equipo. Frente al 190-204, el MDA-550-III costaría de USD&nbsp;1,397.44 a 2,871.58 más con ITBMS; es solo una referencia, porque compara un precio local con uno de EE.&nbsp;UU.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.triob{background:var(--mint)}
+.trio .tbl td:first-child{width:20%}
+.trio .tw{margin-top:18px}
+</style>
+<section id="trio" class="band triob trio" data-tab="comparativo">
+  <div class="wrap">
+    <h2>Comparativo: 125B, 190-204 y <span class="nw">MDA-550-III</span></h2>
+    <p class="intro">El MDA-550-III es un ScopeMeter de la serie 190 III con funciones y accesorios para variadores. En el soldador funciona como un osciloscopio de 4 canales y 500&nbsp;MHz.</p>
+    <div class="tw">
+      <table class="tbl stack">
+        <thead><tr><th>Característica</th><th>Fluke 125B/INT/S</th><th>Fluke 190-204-III-S</th><th>Fluke MDA-550-III</th></tr></thead>
+        <tbody>
+          <tr><td>Canales</td><td>2, con referencia común</td><td>4, aislados entre sí</td><td>4, aislados entre sí, según el manual de la serie 190 III</td></tr>
+          <tr><td>Ancho de banda</td><td>40&nbsp;MHz</td><td>200&nbsp;MHz</td><td class="w">500&nbsp;MHz</td></tr>
+          <tr><td>Muestreo en tiempo real</td><td>40&nbsp;MS/s</td><td>1.25&nbsp;GS/s con 4 canales</td><td>No indicado en la ficha</td></tr>
+          <tr><td>Seguridad</td><td>750&nbsp;V CAT III / 600&nbsp;V CAT IV</td><td>1000&nbsp;V CAT III / 600&nbsp;V CAT IV</td><td>1000&nbsp;V CAT III / 600&nbsp;V CAT IV</td></tr>
+          <tr><td>Armónicos</td><td>Tabla hasta el 51, con THD y factor K</td><td>Solo espectro FFT</td><td class="w">Hasta el 51 con THD, más las bandas de 1 a 9&nbsp;kHz y de 9 a 150&nbsp;kHz</td></tr>
+          <tr><td>Buses de campo</td><td class="w a">Prueba BusHealth de seis tipos de bus</td><td>No</td><td>No</td></tr>
+          <tr><td>Variadores</td><td>VPWM no figura en la ficha</td><td>VPWM y V/Hz</td><td class="w">Pruebas guiadas: entrada, bus DC, salida, modulación, motor y eje</td></tr>
+          <tr><td>Accesorios incluidos</td><td>Pinza i400s, sonda VP41 y cables blindados</td><td>4 sondas 10:1 VPS410-II</td><td class="w">3 sondas de alta tensión VPS421, 1 sonda VPS410-II, 3 pinzas i400s y kit de tensión de eje SVS-500</td></tr>
+          <tr><td>Precio</td><td>USD&nbsp;4,565.64 + ITBMS, en Panamá</td><td>USD&nbsp;8,082.97 + ITBMS, en Panamá</td><td>USD&nbsp;9,388.99 a 10,766.69 en EE.&nbsp;UU.; sin precio local</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <details class="dd" id="d-mda">
+      <summary><span>Ventajas adicionales del MDA-550-III<span class="sm">Pruebas guiadas de variadores, tensión en el eje y armónicos extendidos.</span></span></summary>
+      <div class="ddb">
+        <ul>
+          <li><b>Pruebas guiadas de variadores:</b> entrada del variador con desequilibrio de tensión y corriente, bus DC con rizado, salida, modulación de tensión (dV/dt, tiempo de subida y sobreimpulso), entrada del motor y tensión en el eje, con diagramas de conexión paso a paso.</li>
+          <li><b>Tensión en el eje del motor:</b> detecta las descargas que dañan los rodamientos de motores con variador; trae el kit de escobillas y soporte.</li>
+          <li><b>Armónicos en tres rangos:</b> del 1 al 51, de 1 a 9&nbsp;kHz y de 9 a 150&nbsp;kHz, con THD en tensión y THD/TDD en corriente.</li>
+          <li><b>500&nbsp;MHz:</b> más del doble de ancho de banda que el 190-204.</li>
+          <li><b>Sondas de alta tensión VPS421:</b> tres sondas 100:1 con 2000&nbsp;V de tensión de trabajo, útiles si algún día se mide el tanque.</li>
+          <li><b>Reportes:</b> tiene un generador de informes integrado que guarda unas 50 pantallas por informe y las pasa a la PC por USB o Wi-Fi con FlukeView 2.</li>
+          <li><b>Tres pinzas i400s incluidas:</b> sirven para motores y variadores. Para la entrada del soldador, de 610 a 800&nbsp;A por fase, sigue haciendo falta la i3000s Flex-24.</li>
+        </ul>
+        <p>No hace prueba de buses de campo. En el soldador, las pruebas guiadas no aplican: se usa en modo osciloscopio, igual que el 190-204.</p>
+      </div>
+    </details>
+    <details class="dd" id="d-mdap">
+      <summary><span>Precio del MDA-550-III en EE.&nbsp;UU.<span class="sm">De USD&nbsp;9,388.99 a 10,766.69, sin impuestos ni flete.</span></span></summary>
+      <div class="ddb">
+        <div class="scroll">
+          <table class="ctb">
+            <thead><tr><th>Tienda</th><th>Precio</th></tr></thead>
+            <tbody>
+              <tr><td><a href="https://www.testequity.com/product/39641-1-FLUKE-MDA-550-III">TestEquity</a></td><td>USD&nbsp;9,388.99</td></tr>
+              <tr><td><a href="https://transcat.com/fluke-mda-550-iii-motor-drive-analyzer-4-channel-color-pro">Transcat</a></td><td>USD&nbsp;9,388.99</td></tr>
+              <tr><td><a href="https://www.fluke.com/en-us/product/electrical-testing/portable-oscilloscopes/mda-550">Tienda Fluke</a></td><td>USD&nbsp;10,766.69</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Precios consultados en diciembre de 2026. Para compararlo con el 190-204 hace falta su precio en Panamá.</p>
+      </div>
+    </details>
+    <details class="dd" id="d-mdac">
+      <summary><span>Qué confirmar con el distribuidor antes de cotizarlo<span class="sm">Contenido del kit, precio y plazo de entrega en Panamá.</span></span></summary>
+      <div class="ddb">
+        <ul>
+          <li>Que el kit traiga las tres pinzas i400s: la ficha técnica de Fluke las incluye, pero la lista de Transcat no las menciona.</li>
+          <li>Precio y plazo de entrega en Panamá.</li>
+        </ul>
+        <p class="lk"><a href="https://www.fluke.com/es-mx/producto/comprobacion-electrica/osciloscopios-portatiles/mda-550">Página del MDA-550-III</a><a href="https://media.fluke.com/7c5801b5-3d5c-4f8b-9a58-b106006f1c18_original%20file.pdf">Ficha técnica del MDA-550-III (PDF)</a><a href="https://core.instrumart.com/assets/Fluke-190-III-manual.pdf">Manual de la serie 190 III, que incluye el MDA-550-III (PDF)</a></p>
+      </div>
+    </details>
+  </div>
+</section>
+
+<style>
+.limb{background:var(--rose)}
+.lim{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px;list-style:none;padding:0;margin:22px 0 0}
+.lim li{background:#fff;border-radius:20px;padding:16px 18px}
+.lim h3{font-size:19px;margin-bottom:6px}.lim p{margin:0}
+</style>
+<section id="limites" class="band limb" data-tab="limites">
+  <div class="wrap">
+    <h2>Lo que ninguno de los tres resuelve solo</h2>
+    <ul class="lim">
+      <li><h3>Tanque y bobina: no medir</h3><p>Según la topología del tanque, la tensión en los condensadores de resonancia puede superar el límite de las sondas, y el campo de alta frecuencia cerca de la bobina induce errores en los cables. Se usa la instrumentación del propio soldador y el procedimiento de Sanzheng. El MDA-550-III trae sondas VPS421 de 2000&nbsp;V, pero igual hay que confirmar con Sanzheng la tensión máxima del tanque.</p></li>
+      <li><h3>Corriente a 250–300&nbsp;kHz</h3><p>Las pinzas i400s (incluidas en el 125B y en el MDA-550-III) e i3000s Flex llegan a 10 y 50&nbsp;kHz. Para la corriente de los inversores y del tanque hace falta una sonda Rogowski de banda ancha, de varios MHz y con el rango de corriente adecuado.</p></li>
+      <li><h3>Corriente de entrada a plena carga</h3><p>Con la alimentación de 380&nbsp;V, la entrada del soldador consume de 610 a 800&nbsp;A por fase. Supera los 400&nbsp;A de la i400s, también la de las tres que trae el MDA-550-III: se usa la pinza flexible i3000s Flex-24.</p></li>
+      <li><h3>Estudio formal de armónicos</h3><p>Para demostrar cumplimiento de IEEE 519 o un contrato con la distribuidora, ninguno de los tres sustituye a un analizador de calidad de energía trifásico. El MDA-550-III mide THD y TDD, pero no reemplaza un registro formal de varios días.</p></li>
+      <li><h3>Compuertas del lado alto</h3><p>Con cambios de tensión muy rápidos, la lectura del 190-204 o del MDA-550-III puede mostrar ruido de modo común. Si se necesita precisión fina en el tiempo muerto, conviene una sonda diferencial o una sonda con aislamiento óptico.</p></li>
+      <li><h3>Redes Ethernet industriales</h3><p>Ninguno de los tres prueba PROFINET ni EtherNet/IP. La prueba BusHealth del 125B cubre buses seriales; para Ethernet industrial hace falta un probador de cableado y red.</p></li>
+      <li><h3>Seguridad del personal</h3><p>Las mediciones con el soldador energizado las hace solo personal calificado, con equipo de protección contra arco eléctrico según NFPA 70E y un procedimiento escrito. Siempre que se pueda, las sondas se conectan con el equipo desenergizado.</p></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.src{display:grid;gap:28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));margin-top:10px}
+.src h3{font-size:19px;margin-bottom:8px}.src ul{margin:0;padding-left:1.2em}.src li{margin:.4em 0}
+</style>
+<section id="fuentes" class="band" data-tab="limites">
+  <div class="wrap src">
+    <div>
+      <h3>Supuestos</h3>
+      <ul>
+        <li>La alimentación del soldador es de 380&nbsp;V trifásica desde un transformador, dato de la planta; con ella se calcula la corriente de entrada.</li>
+        <li>No se confirmó si el tanque es resonante serie o paralelo; por eso se trata como zona de no medición.</li>
+        <li>El simulador usa formas de onda idealizadas para mostrar las capacidades de cada equipo; no reproduce el soldador real.</li>
+        <li>Los puntajes de la matriz y la cobertura por equipo son criterio técnico de esta comparación, no de Fluke. La nota de costo del MDA-550-III usa el precio de EE.&nbsp;UU., porque no hay precio local.</li>
+        <li>El aislamiento de las entradas del MDA-550-III se toma del manual de la serie 190 III; su ficha técnica no lo declara.</li>
+        <li>Los precios del 125B y del 190-204 son del distribuidor en Panamá, de diciembre de 2026, antes de ITBMS; hay que confirmarlos con una cotización vigente. Los del MDA-550-III son de EE.&nbsp;UU., de diciembre de 2026, sin ITBMS ni flete.</li>
+      </ul>
+    </div>
+    <div>
+      <h3>Fuentes</h3>
+      <ul>
+        <li><a href="https://www.fluke.com/en/product/electrical-testing/portable-oscilloscopes/fluke-120b">Fluke: especificaciones de la serie 120B (125B)</a></li>
+        <li><a href="https://fluke.com/en/product/electrical-testing/portable-oscilloscopes/190-series-iii">Fluke: especificaciones de la serie 190 III (190-204)</a> y su <a href="https://www.transcat.com/media/pdf/fluke-190-III-series-datasheet.pdf">ficha técnica (PDF)</a></li>
+        <li><a href="https://docs.rs-online.com/d25a/A700000015028833.pdf">Manual de usuario 123B/124B/125B (referencia COM común)</a></li>
+        <li><a href="https://www.fluke.com/en-us/product/accessories/current-clamps/fluke-i400s">Fluke: pinza i400s</a></li>
+        
+        <li><a href="https://www.fluke.com/en-us/product/accessories/current-clamps/fluke-i3000s-flex-24">Fluke: pinza flexible i3000s Flex-24</a> y su <a href="https://media.fluke.com/3001fbdf-19d0-4332-aa75-b106007b3ae8_original%20file.pdf">ficha técnica (PDF)</a></li>
+        <li><a href="https://www.fluke.com/es-mx/producto/comprobacion-electrica/osciloscopios-portatiles/mda-550">Fluke: MDA-550-III</a>, su <a href="https://media.fluke.com/7c5801b5-3d5c-4f8b-9a58-b106006f1c18_original%20file.pdf">ficha técnica (PDF)</a> y el <a href="https://core.instrumart.com/assets/Fluke-190-III-manual.pdf">manual de la serie 190 III (PDF)</a></li>
+        <li><a href="https://www.testequity.com/product/39641-1-FLUKE-MDA-550-III">TestEquity</a> y <a href="https://transcat.com/fluke-mda-550-iii-motor-drive-analyzer-4-channel-color-pro">Transcat</a>: precio del MDA-550-III</li>
+        <li>Ficha técnica del soldador Sanzheng GGP-400/0.3-CC, documento de la planta.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<script>
+{
+const RM=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const $=id=>document.getElementById(id);
+const fmt=n=>Math.round(n).toLocaleString('en-US');
+
+/* ---------- Diagrama del soldador ---------- */
+const ST={si:['Sí','ok'],parcial:['Parcial','mid'],no:['No','bad'],acc:['Con accesorio','acc'],stop:['No medir','stop']};
+const T6='No medir. Según la topología, la tensión del tanque puede superar el límite de las sondas, y el campo magnético de alta frecuencia cerca de la bobina induce errores en los cables. Se usa la instrumentación del propio soldador y el procedimiento de Sanzheng.';
+const PTS={
+P1:{n:'Red trifásica',m:'Tensión de las tres fases, muescas del rectificador, desbalance y armónicos que el soldador devuelve a la red.',y:'Un problema de alimentación o del rectificador aparece aquí primero, y los armónicos afectan a otros equipos de la planta.',a:['si','Ve dos tensiones a la vez, con referencia común, y da la tabla de armónicos hasta el orden 51. Su pinza i400s llega a 400 A, y con la alimentación de 380 V la entrada consume de 610 a 800 A por fase: hace falta la pinza flexible i3000s Flex-24.'],b:['si','Ve las tres fases y el bus DC a la vez, cada una con su propia referencia. Mide W, VA, VAR y FP; los armónicos solo como FFT, sin tabla. La corriente se mide con la pinza flexible i3000s Flex-24.'],more:'d-pinza',ml:'Ver la pinza elegida'},
+P2:{n:'Bus DC de 450 V',sim:'p2',m:'Nivel y rizado del bus, caídas al arrancar la soldadura y estado de los condensadores.',y:'Un condensador degradado o un rizado alto acelera las fallas de los MOSFET.',a:['si','Los 450 V nominales están dentro de su límite, pero con la red de 380 V el pico rectificado llega a unos 537 V, y a 591 V si la red sube 10 %: queda poco margen.'],b:['si','Margen hasta 1000 V en CAT III. Puede ver el bus junto con las tres fases de entrada para encontrar el origen de una caída.']},
+P3:{n:'Compuertas MOSFET',sim:'p3',m:'Pulsos de disparo de cada MOSFET, tiempo muerto entre el transistor alto y el bajo, y oscilaciones en la compuerta.',y:'Un tiempo muerto mal ajustado o un driver débil provoca un cortocircuito de rama y quema los MOSFET: es la falla más cara del inversor.',a:['no','Sus dos entradas comparten la referencia COM, y el manual exige que todo lo conectado a COM esté al mismo potencial. La referencia del MOSFET alto se mueve a 250–300 kHz, así que no se puede ver junto al bajo. Además toma un punto cada 25 ns en tiempo real.'],b:['si','Sus cuatro entradas están aisladas entre sí: ve la compuerta alta y la baja a la vez, cada una con su propia referencia, con un punto cada 0.4 ns usando dos canales.']},
+P4:{n:'Salida de los 4 inversores',sim:'p4',m:'Onda cuadrada de cada módulo de 100 kW, su simetría y la sincronía entre los cuatro módulos en paralelo.',y:'Si un módulo se desfasa o pierde pulsos, los otros tres cargan más corriente y se recalientan.',a:['parcial','Solo dos puntos a la vez y con la misma referencia, por ejemplo el negativo del bus. Para comparar los cuatro módulos hay que medir por pares, en momentos distintos.'],b:['si','Los cuatro módulos al mismo tiempo en la misma pantalla, con 200 MHz para ver los flancos de conmutación.'],more:'d-inv',ml:'¿Hay que medir los 4 a la vez?'},
+P5:{n:'Corriente de alta frecuencia',m:'Corriente de salida de cada inversor y del tanque, a 250–300 kHz y cientos de amperios.',y:'Confirma que los cuatro módulos reparten la carga por igual y detecta desintonía del tanque.',a:['acc','La pinza i400s incluida solo mide de 5 Hz a 10 kHz. Necesita una sonda Rogowski de banda ancha, de varios MHz.'],b:['acc','No incluye pinza. Igual que el 125B, necesita una sonda Rogowski de banda ancha.']},
+P6:{n:'Tanque y bobina',m:'El tanque es el circuito resonante del soldador: un banco de condensadores y un transformador de salida sintonizados a 250–300 kHz. La bobina rodea el tubo abierto y, por inducción, calienta los bordes del fleje hasta la temperatura de soldadura.',y:'Es la zona de mayor riesgo del soldador.',a:['stop',T6],b:['stop',T6],more:'d-tanque',ml:'Más sobre el tanque y la bobina'},
+P7:{n:'Control y disparo',m:'Sincronismo y seguimiento de frecuencia, realimentación de corriente y tensión, y fuentes de 15 y 24 V.',y:'Una señal de control inestable se ve como fallas intermitentes de soldadura.',a:['parcial','Ve dos señales con referencia común: suficiente para revisar una fuente o una señal a la vez.'],b:['si','Correlaciona hasta cuatro señales a la vez, por ejemplo disparo, realimentación, bus DC y salida, para saber qué falla primero.']}
+};
+const STG=[
+{n:'Red trifásica',s:'Cable de 2 × 185 mm² por fase',g:'sine',p:['P1']},
+{n:'Rectificador y bus DC',s:'450 V · 890 A',g:'dc',p:['P2']},
+{n:'4 inversores MOSFET',s:'4 × 100 kW',g:'sq',p:['P3','P4']},
+{n:'Tanque y bobina',s:'250–300 kHz · más de 400 kW',g:'hf',p:['P5','P6']}
+];
+const wave=t=>{
+  if(t==='sine')return 'M0 15 C6 1 19 1 25 15 S44 29 50 15 S69 1 75 15 S94 29 100 15';
+  if(t==='sq')return 'M0 24 H10 V6 H30 V24 H50 V6 H70 V24 H90 V6 H100';
+  if(t==='pulse')return 'M0 24 H14 V6 H20 V24 H44 V6 H50 V24 H74 V6 H80 V24 H100';
+  const y=t==='dc'?10:15;let d=t==='dc'?'M0 10 Q2 6 4 10':'M0 15 Q2 2 4 15';
+  for(let x=8;x<=100;x+=4)d+=' T'+x+' '+y;
+  return d;
+};
+let scope='b',sel='P3',hintOn=true;
+const chip=id=>{const p=PTS[id],[lab,cls]=ST[p[scope][0]];const on=id===sel;return `<button type="button" class="pt s-${cls}${on?' on':''}${hintOn&&id==='P1'?' pulse':''}" data-p="${id}" aria-pressed="${on}"><b>${id}</b><span>${p.n}</span><span class="rw"><i>${lab}</i><span class="vd">${on?'Abierto':'Ver detalle ›'}</span></span></button>`};
+const badge=v=>{const [lab,cls]=ST[v];return `<span class="bd s-${cls}">${lab}</span>`};
+const cols=()=>matchMedia('(max-width:619px)').matches?1:4;
+let lastCols=0;
+function arrow(){const d=$('detail'),c=document.querySelector(`.pt[data-p="${sel}"]`);if(!d||!c)return;const r=c.getBoundingClientRect(),q=d.getBoundingClientRect();d.style.setProperty('--ax',Math.max(18,Math.min(q.width-18,r.left+r.width/2-q.left))+'px')}
+function drawDiag(){
+  const st=$('stages');
+  st.innerHTML=STG.map((s,i)=>`<div class="st${i<STG.length-1?' ar':''}"><svg viewBox="0 0 100 30" preserveAspectRatio="none" aria-hidden="true"><path d="${wave(s.g)}"/></svg><h4>${s.n}</h4><p>${s.s}</p><div class="pts">${s.p.map(chip).join('')}</div></div>`).join('');
+  $('ctl').innerHTML=`<div><svg viewBox="0 0 100 30" preserveAspectRatio="none" aria-hidden="true"><path d="${wave('pulse')}"/></svg><h4>Control y disparo</h4><p>Tarjeta de control y drivers de los cuatro inversores</p></div><div class="pts">${chip('P7')}</div>`;
+  const old=$('detail');if(old)old.remove();
+  lastCols=cols();
+  if(sel){
+    const p=PTS[sel],d=document.createElement('div');
+    d.id='detail';d.className='detail';d.setAttribute('aria-live','polite');
+    d.innerHTML=`<button type="button" class="x" data-x="1">Cerrar</button><h4>${sel} · ${p.n}</h4><p><b>Qué se mide.</b> ${p.m}</p><p><b>Por qué importa.</b> ${p.y}</p><div class="vs"><div><h5>Fluke 125B ${badge(p.a[0])}</h5><p>${p.a[1]}</p></div><div><h5>Fluke 190-204 ${badge(p.b[0])}</h5><p>${p.b[1]}</p></div></div>${p.sim||p.more?`<div class="acts">${p.sim?`<button type="button" class="go" data-go="${p.sim}">Ver ${sel} en el simulador</button>`:''}${p.more?`<button type="button" class="go2" data-open="${p.more}">${p.ml} ↓</button>`:''}</div>`:''}`;
+    if(sel==='P7')$('ctl').after(d);
+    else{
+      const i=STG.findIndex(s=>s.p.includes(sel)),end=Math.min(Math.floor(i/lastCols)*lastCols+lastCols-1,STG.length-1);
+      st.children[end].after(d);st.children[end].classList.add('nd');
+    }
+    arrow();
+  }
+  $('sA').setAttribute('aria-pressed',scope==='a');
+  $('sB').setAttribute('aria-pressed',scope==='b');
+}
+window.addEventListener('resize',()=>{if(cols()!==lastCols)drawDiag();else arrow()});
+
+/* ---------- Simulador ---------- */
+const cv=$('scr'),g=cv.getContext('2d');
+const sim={sc:'a',sig:'p3',f:280,dt:300,tb:'cyc',fault:true,live:!RM};
+const SIG={
+  p3:{n:2,lab:['Compuerta MOSFET alto','Compuerta MOSFET bajo'],vmin:-5,vmax:20,avA:[false,true],why:'Comparte la referencia COM con el otro canal'},
+  p4:{n:4,lab:['Inversor 1','Inversor 2','Inversor 3','Inversor 4'],vmin:-650,vmax:650,avA:[true,true,false,false],why:'El 125B solo tiene 2 canales'},
+  p2:{n:1,lab:['Bus DC 450 V (zoom ±10 V)'],vmin:440,vmax:460,avA:[true],why:''}
+};
+const COL=['#9ff0c8','#ffc4a8','#fff09a','#b9d4ff'];
+const E=(x,tr)=>1/(1+Math.exp(-x*4.4/tr));
+const R=(x,A,p,k)=>x>0?A*Math.exp(-x/k)*Math.sin(2*Math.PI*x/p):0;
+const per=(t,T,fn)=>{const m=((t%T)+T)%T;return fn(m+T)+fn(m)+fn(m-T)};
+function val(ch,t){
+  const T=1e6/sim.f,d=sim.dt;
+  if(sim.sig==='p3'){
+    const on=ch===0?d/2:T/2+d/2,off=ch===0?T/2-d/2:T-d/2;
+    return per(t,T,m=>15*(E(m-on,40)-E(m-off,40))+R(m-on,2.5,40,45)-R(m-off,2.5,40,45));
+  }
+  if(sim.sig==='p4'){
+    const ph=(sim.fault&&ch===2?0.05*T:0)+[0,3,-2,4][ch];
+    return -450+per(t,T,m=>900*(E(m-ph,60)-E(m-ph-T/2,60))+R(m-ph,70,66,90)-R(m-ph-T/2,70,66,90));
+  }
+  return 450+3.5*Math.sin(2*Math.PI*2*sim.f*1e-6*t)+0.8*Math.sin(t/7.3)+0.5*Math.sin(t/2.9);
+}
+function win(){
+  const T=1e6/sim.f;
+  if(sim.tb==='cyc')return[-1000,10000];
+  if(sim.sig==='p3')return[T/2-sim.dt/2-400,2000];
+  if(sim.sig==='p4')return[-500,2000];
+  return[0,2000];
+}
+let seed=1;const rnd=()=>{seed=seed*16807%2147483647;return seed/2147483647};
+function render(){
+  const W=cv.clientWidth,H=cv.clientHeight;if(!W||!H)return;
+  seed=sim.live?1+Math.floor(Math.random()*1e9):12345;
+  g.fillStyle='#262440';g.fillRect(0,0,W,H);
+  const top0=26;
+  g.strokeStyle='rgba(200,195,240,.14)';g.lineWidth=1;g.beginPath();
+  for(let i=0;i<=10;i++){const x=Math.round(i*W/10)+.5;g.moveTo(x,top0);g.lineTo(x,H)}
+  for(let i=0;i<=8;i++){const y=Math.round(top0+i*(H-top0)/8)+.5;g.moveTo(0,y);g.lineTo(W,y)}
+  g.stroke();
+  const S=SIG[sim.sig],n=S.n,lh=(H-top0)/n,[t0,span]=win(),X=t=>(t-t0)/span*W;
+  const fs=W<420?11:12;
+  g.font=`600 ${fs}px Inter, sans-serif`;g.fillStyle='#e9e6ff';g.textAlign='left';
+  const rate=sim.sc==='b'?(n>2?'1.25 GS/s':'2.5 GS/s'):(sim.tb==='cyc'?'40 MS/s tiempo real':'muestreo equivalente');
+  g.fillText((sim.sc==='a'?'Fluke 125B':'Fluke 190-204')+' · '+rate,8,17);
+  g.textAlign='right';g.fillText(sim.tb==='cyc'?'1 µs/div':'200 ns/div',W-8,17);g.textAlign='left';
+  for(let i=0;i<n;i++){
+    const top=top0+i*lh,av=sim.sc==='b'||S.avA[i];
+    if(i){g.strokeStyle='rgba(233,230,255,.35)';g.beginPath();g.moveTo(0,top+.5);g.lineTo(W,top+.5);g.stroke()}
+    g.fillStyle=COL[i];g.font=`600 ${fs}px Inter, sans-serif`;g.fillText(`CH${i+1} · ${S.lab[i]}`,8,top+16);
+    if(!av){
+      g.fillStyle='rgba(255,180,195,.12)';g.fillRect(0,top+22,W,lh-24);
+      g.textAlign='center';g.fillStyle='#ffd0da';g.font=`600 ${fs+2}px Inter, sans-serif`;g.fillText('No disponible en el 125B',W/2,top+lh/2+6);
+      g.fillStyle='#d9d6f0';g.font=`${fs}px Inter, sans-serif`;g.fillText(S.why,W/2,top+lh/2+24);g.textAlign='left';continue;
+    }
+    const Y=v=>top+22+(1-(v-S.vmin)/(S.vmax-S.vmin))*(lh-30);
+    g.strokeStyle=COL[i];g.fillStyle=COL[i];g.lineWidth=1.6;
+    if(sim.sc==='b'){
+      g.beginPath();for(let px=0;px<=W;px+=.5){const y=Y(val(i,t0+span*px/W));px?g.lineTo(px,y):g.moveTo(px,y)}g.stroke();
+    }else if(sim.tb==='cyc'){
+      const ph=rnd()*25;g.beginPath();let f=true;
+      for(let t=t0+ph;t<=t0+span;t+=25){const x=X(t),y=Y(val(i,t));f?g.moveTo(x,y):g.lineTo(x,y);f=false}g.stroke();
+    }else{
+      for(let k=0;k<900;k++){const t=t0+rnd()*span,j=(rnd()-.5)*10;g.fillRect(X(t)-.9,Y(val(i,t+j))-.9,1.8,1.8)}
+    }
+  }
+  g.setLineDash([4,4]);g.strokeStyle='rgba(255,255,255,.7)';g.lineWidth=1;g.fillStyle='#ffffff';g.font=`600 ${fs}px Inter, sans-serif`;
+  const T=1e6/sim.f;
+  if(sim.sig==='p3'&&sim.sc==='b'){
+    const a=X(T/2-sim.dt/2),b=X(T/2+sim.dt/2);
+    g.beginPath();g.moveTo(a,top0);g.lineTo(a,H);g.moveTo(b,top0);g.lineTo(b,H);g.stroke();
+    const lab=`tiempo muerto ${sim.dt} ns`,w=g.measureText(lab).width;
+    const lx=b-a>w+12?(a+b)/2-w/2:Math.min(b+6,W-w-6);
+    g.fillStyle='#262440';g.fillRect(lx-4,top0+lh-14,w+8,18);g.fillStyle='#fff';g.fillText(lab,lx,top0+lh);
+  }
+  if(sim.sig==='p4'&&sim.sc==='b'&&sim.fault){
+    const a=X(0),b=X(.05*T),top=top0+2*lh;
+    g.beginPath();g.moveTo(a,top0);g.lineTo(a,H);g.moveTo(b,top);g.lineTo(b,top+lh);g.stroke();
+    const lab=`atraso de ${Math.round(.05*T)} ns`;g.fillText(lab,Math.min(b+6,W-g.measureText(lab).width-6),top+lh-8);
+  }
+  g.setLineDash([]);
+}
+function readouts(){
+  const S=SIG[sim.sig],n=S.n,T=1e6/sim.f,A=sim.sc==='a';
+  const avail=A?S.avA.filter(Boolean).length:n;
+  $('r1').textContent=A?(sim.tb==='cyc'?'Un punto cada 25 ns, en tiempo real.':'Reconstruida con muestras de muchos ciclos: sirve si la señal se repite idéntica, no capta un evento único.'):`Un punto cada ${n>2?'0.8':'0.4'} ns, en tiempo real, en cada canal.`;
+  $('r2').textContent=`${avail} de ${n}`;
+  let r3,rv;
+  if(sim.sig==='p3'){
+    r3=A?'Tiempo muerto: no se puede medir, falta la compuerta alta.':`Tiempo muerto: ${sim.dt} ns, entre el apagado del MOSFET alto y el encendido del bajo.`;
+    rv=A?'Con el 125B este diagnóstico no es posible.':'El 190-204 resuelve este diagnóstico.';
+  }else if(sim.sig==='p4'){
+    if(A)r3=sim.fault?'El atraso del inversor 3 no se ve: solo muestra los inversores 1 y 2.':'Solo se comparan los inversores 1 y 2.';
+    else r3=sim.fault?`Inversor 3 atrasado ${Math.round(.05*T)} ns respecto a los otros tres.`:'Los cuatro inversores están en fase.';
+    rv=A?'Con el 125B la falla puede pasar sin verse.':'El 190-204 muestra la falla en una sola captura.';
+  }else{
+    r3=`Rizado de alta frecuencia a ${2*sim.f} kHz sobre los 450 V.`;rv='Aquí los dos equipos sirven.';
+  }
+  $('r3').textContent=r3;$('rv').textContent=rv;
+  $('sn').textContent=A?'Fluke 125B: 2 canales con referencia común, 40 MHz.':'Fluke 190-204: 4 canales aislados entre sí, 200 MHz.';
+}
+function syncSim(){
+  document.querySelectorAll('#simctl [data-g]').forEach(b=>b.setAttribute('aria-pressed',String(sim[b.dataset.g]===b.dataset.v)));
+  $('ffo').textContent=sim.f;$('fdo').textContent=sim.dt;
+  $('fd').disabled=sim.sig!=='p3';$('fx').disabled=sim.sig!=='p4';
+  $('lv').setAttribute('aria-pressed',String(sim.live));$('lv').textContent=sim.live?'Captura en vivo':'Captura congelada';
+  render();readouts();
+}
+function sizeCv(){const d=window.devicePixelRatio||1,w=cv.clientWidth,h=cv.clientHeight;cv.width=Math.round(w*d);cv.height=Math.round(h*d);g.setTransform(d,0,0,d,0,0);render()}
+const cvObs=new ResizeObserver(sizeCv);cvObs.observe(cv);
+let vis=true;const visObs=new IntersectionObserver(es=>{vis=es[0].isIntersecting});visObs.observe(cv);
+let last=0;
+function loop(ts){if(sim.live&&vis&&sim.sc==='a'&&ts-last>140){last=ts;render()}requestAnimationFrame(loop)}
+if(!RM)requestAnimationFrame(loop);
+$('simctl').addEventListener('click',e=>{const b=e.target.closest('button[data-g]');if(b){sim[b.dataset.g]=b.dataset.v;syncSim()}});
+$('ff').addEventListener('input',e=>{sim.f=+e.target.value;syncSim()});
+$('fd').addEventListener('input',e=>{sim.dt=+e.target.value;syncSim()});
+$('fx').addEventListener('change',e=>{sim.fault=e.target.checked;syncSim()});
+$('lv').addEventListener('click',()=>{sim.live=!sim.live;syncSim()});
+if(RM)$('lv').hidden=true;
+
+$('dg').addEventListener('click',e=>{
+  const go=e.target.closest('[data-go]');
+  if(go){sim.sig=go.dataset.go;sim.sc=scope;syncSim();location.hash='simulador';return}
+  const op=e.target.closest('[data-open]');
+  if(op){const d=$(op.dataset.open);if(d){d.open=true;d.scrollIntoView({behavior:RM?'auto':'smooth',block:'start'})}return}
+  if(e.target.closest('[data-p]'))hintOn=false;
+  if(e.target.closest('[data-x]')){const was=sel;sel=null;drawDiag();const n=document.querySelector(`[data-p="${was}"]`);if(n)n.focus();return}
+  const b=e.target.closest('[data-p]');if(b){const id=b.dataset.p;sel=sel===id?null:id;drawDiag();const n=document.querySelector(`[data-p="${id}"]`);if(n)n.focus()}
+});
+$('sA').addEventListener('click',()=>{scope='a';drawDiag()});
+$('sB').addEventListener('click',()=>{scope='b';drawDiag()});
+drawDiag();syncSim();
+
+/* ---------- Matriz ---------- */
+const NM=['El 125B','El 190-204','El MDA-550-III'];
+const rank=v=>v.map((x,i)=>[x,i]).sort((p,q)=>q[0]-p[0]);
+const CR=[
+{n:'Diagnóstico del soldador HF',y:'Compuertas, sincronía de los 4 inversores, flancos de conmutación',a:2,b:5,m:5},
+{n:'Seguridad y aislamiento',y:'Categoría de medición y entradas aisladas entre sí',a:3,b:5,m:5},
+{n:'Versatilidad en planta',y:'Variadores, servos, prensa, señales múltiples',a:3,b:5,m:5},
+{n:'Armónicos y calidad de energía',y:'Tabla de armónicos y medición de potencia',a:4,b:3,m:5},
+{n:'Buses de campo',y:'Prueba automática de Profibus, Modbus, CAN y otros',a:5,b:2,m:2},
+{n:'Registro de fallas intermitentes',y:'Duración de registro, canales y repetición de pantallas',a:4,b:5,m:5},
+{n:'Costo de compra',y:'Precio del kit más accesorios básicos',a:5,b:3,m:2}
+];
+const PRE={sold:[35,15,15,10,5,10,10],gen:[10,15,20,20,15,10,10],pres:[20,15,15,10,5,5,30]};
+$('crit').innerHTML=CR.map((c,i)=>`<div class="cr"><div><span class="t">${c.n}</span><span class="small mut">${c.y}</span></div><div><label for="w${i}">Peso: <output id="o${i}"></output></label><input type="range" id="w${i}" min="0" max="50" step="5"></div><div class="small">125B <b>${c.a}</b> · 190-204 <b>${c.b}</b> · MDA <b>${c.m}</b></div></div>`).join('');
+const rng=CR.map((c,i)=>$('w'+i)),outs=CR.map((c,i)=>$('o'+i));
+const pbtn=[...document.querySelectorAll('.presets button[data-k]')];
+function calc(){
+  let sw=0,sa=0,sb=0,sm=0;
+  rng.forEach((r,i)=>{const w=+r.value;outs[i].textContent=w;sw+=w;sa+=w*CR[i].a;sb+=w*CR[i].b;sm+=w*CR[i].m});
+  const v=[sa,sb,sm].map(s=>sw?Math.round(s/(sw*5)*100):0);
+  [['nA','bA'],['nB','bB'],['nM','bM']].forEach(([n,b],i)=>{$(n).textContent=sw?v[i]:'–';$(b).style.width=v[i]+'%'});
+  const r=rank(v);
+  $('gap').textContent=!sw?'Asigne peso a al menos un criterio.':r[0][0]===r[1][0]?`${NM[r[0][1]]} y ${NM[r[1][1]].replace('El ','el ')} empatan arriba con ${r[0][0]} puntos.`:`${NM[r[0][1]]} queda primero, ${r[0][0]-r[1][0]} puntos sobre ${NM[r[1][1]].replace('El ','el ')}.`;
+}
+function preset(k){PRE[k].forEach((w,i)=>rng[i].value=w);pbtn.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.k===k)));calc()}
+pbtn.forEach(b=>b.addEventListener('click',()=>preset(b.dataset.k)));
+rng.forEach(r=>r.addEventListener('input',()=>{pbtn.forEach(b=>b.setAttribute('aria-pressed','false'));calc()}));
+preset('sold');
+
+/* ---------- ¿Qué medirá? ---------- */
+const LV=['No','Parcial','Completo'];
+const EQ=[
+{n:'Soldador de alta frecuencia',a:1,b:2,m:2,on:true,t:'El 190-204 y el MDA-550-III miden las compuertas de los MOSFET y comparan los cuatro inversores a la vez. El 125B se queda en la red y el bus DC.'},
+{n:'Variadores de frecuencia',a:1,b:2,m:2,on:true,t:'El 190-204 ve las tres fases de salida y el bus DC juntos, con VPWM y V/Hz, y 200 MHz para los picos por onda reflejada. El MDA-550-III agrega pruebas guiadas, desequilibrio y tensión en el eje del motor.'},
+{n:'Filtros de armónicos',a:2,b:1,m:2,on:false,t:'El 125B y el MDA-550-III dan los armónicos hasta el orden 51; el MDA suma THD/TDD y las bandas de 1 a 150 kHz. El 190-204 solo ofrece FFT. Para un estudio formal según IEEE 519 conviene un analizador de calidad de energía.'},
+{n:'Servomotores y encoders',a:1,b:2,m:2,on:false,t:'El 190-204 y el MDA-550-III ven las señales A, B y Z del encoder más una señal de potencia al mismo tiempo, con ancho de banda de sobra para la comunicación serial.'},
+{n:'Buses de campo',a:2,b:1,m:1,on:false,t:'La prueba BusHealth del 125B da un veredicto de calidad de señal en Profibus, Modbus, CAN, AS-i, Interbus y Foundation Fieldbus. El 190-204 y el MDA-550-III muestran la señal sin veredicto.'},
+{n:'Prensa troqueladora y controles',a:2,b:2,m:2,on:true,t:'Sensores, válvulas, cortinas de luz y salidas de PLC. El 190-204 y el MDA-550-III siguen la secuencia en cuatro canales; el 125B suma multímetro, que los otros dos no tienen.'},
+{n:'Fuentes de 24 V y UPS',a:2,b:2,m:2,on:false,t:'Rizado, caídas y cortes: los tres los capturan y los registran durante días.'}
+];
+$('eqg').innerHTML=EQ.map((q,i)=>`<label class="eqc" for="q${i}"><span class="hd"><input type="checkbox" id="q${i}"${q.on?' checked':''}><h3>${q.n}</h3></span><span class="cov"><span class="c${q.a}">125B: ${LV[q.a]}</span><span class="c${q.b}">190-204: ${LV[q.b]}</span><span class="c${q.m}">MDA: ${LV[q.m]}</span></span><p>${q.t}</p></label>`).join('');
+const qs=EQ.map((q,i)=>$('q'+i));
+function eqCalc(){
+  let n=0,a=0,b=0,m=0;qs.forEach((c,i)=>{if(c.checked){n++;a+=EQ[i].a;b+=EQ[i].b;m+=EQ[i].m}});
+  const v=[a,b,m].map(s=>n?Math.round(s/(2*n)*100):0);
+  [['eAn','eA'],['eBn','eB'],['eMn','eM']].forEach(([o,f],i)=>{$(o).textContent=n?v[i]+'%':'–';$(f).style.width=v[i]+'%'});
+  const r=rank(v),top=r.filter(x=>x[0]===r[0][0]).map(x=>NM[x[1]].replace('El ','el ')),en=n===1?'1 equipo marcado':n+' equipos marcados';
+  $('eqt').textContent=!n?'Marque al menos un equipo.':top.length===3?`Con ${en}, los tres cubren lo mismo: ${r[0][0]} %.`:top.length===2?`Con ${en}, ${top[0]} y ${top[1]} cubren el ${r[0][0]} %; ${NM[r[2][1]].replace('El ','el ')}, el ${r[2][0]} %.`:`Con ${en}, ${top[0]} cubre más: ${r[0][0]} %.`;
+}
+qs.forEach(c=>c.addEventListener('change',eqCalc));eqCalc();
+
+/* ---------- Pestañas ---------- */
+const TABS=['soldador','simulador','comparativo','planta','costo','limites'];
+const secs=[...document.querySelectorAll('section[data-tab]')];
+const tlinks=[...document.querySelectorAll('#tabs a[data-tab]')];
+function show(t,target){
+  secs.forEach(s=>{s.hidden=s.dataset.tab!==t});
+  tlinks.forEach(a=>{if(a.dataset.tab===t)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});
+  if(t==='soldador')drawDiag();
+  if(t==='simulador')sizeCv();
+  const el=target&&document.getElementById(target);
+  if(el){if(el.tagName==='DETAILS')el.open=true;el.scrollIntoView()}
+  else{const y=$('tabs').getBoundingClientRect().top+window.scrollY;if(window.scrollY>y)window.scrollTo(0,y)}
+}
+function route(){
+  const hs=decodeURIComponent(location.hash.slice(1));
+  if(TABS.includes(hs))return show(hs);
+  const el=hs&&document.getElementById(hs),s=el&&el.closest('section[data-tab]');
+  show(s?s.dataset.tab:'soldador',s&&s.id!==hs?hs:null);
+}
+window.addEventListener('hashchange',route);
+route();
+}
+</script>
+</body>
+</html>
